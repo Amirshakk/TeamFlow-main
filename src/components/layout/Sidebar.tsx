@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom'
-import { LayoutDashboard, KanbanSquare, Settings, LogOut } from 'lucide-react'
+import { LayoutDashboard, KanbanSquare, LogOut } from 'lucide-react'
 import { motion } from 'framer-motion'
 import { useAuth } from '@/contexts/AuthContext'
 import { cn } from '@/lib/utils'

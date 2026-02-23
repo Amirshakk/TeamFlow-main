@@ -1,6 +1,5 @@
 import { useState } from 'react'
-import { DragDropContext, Droppable, Draggable, DropResult } from '@hello-pangea/dnd'
-import { Card } from '@/components/ui/Card'
+import { DragDropContext, DropResult } from '@hello-pangea/dnd'
 import { mockTasks, Task } from '@/data/mockData'
 import KanbanColumn from './components/KanbanColumn'
 import { motion } from 'framer-motion'

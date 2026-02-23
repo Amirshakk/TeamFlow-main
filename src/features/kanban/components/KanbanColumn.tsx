@@ -1,5 +1,4 @@
 import { Droppable } from '@hello-pangea/dnd'
-import { Card } from '@/components/ui/Card'
 import KanbanTaskCard from './KanbanTaskCard'
 import { Task } from '@/data/mockData'
 
